@@ -12,9 +12,7 @@
 - https://5.6bcloud.top
 
 ## TG 专属售后群
-
-@niubihh
-
+https://t.me/niubihh
 ## 套餐
 
 优惠码：**牛逼机场666**，平时减 5 毛钱。
