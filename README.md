@@ -39,10 +39,10 @@
 
 下载链接：https://dl.nbfast.cc/
 
-- Windows：x64 安装版（推荐）、ARM64 安装版，v1.2.2
-- macOS：Apple Silicon（推荐）、Intel，v1.2.2
-- Android：通用版（推荐）、arm64、32 位 ARM，v1.2.2
-- Android TV：arm64、32 位 ARM，v1.2.2
+- Windows：x64 安装版（推荐）、ARM64 安装版，v1.2.8
+- macOS：Apple Silicon（推荐）、Intel，v1.2.8
+- Android：通用版（推荐）、arm64、32 位 ARM，v1.2.8
+- Android TV：arm64、32 位 ARM，v1.2.8
 - Linux：AppImage、DEB、RPM，独立版本 v4.2.0
 - 另有 SHA-256 校验文件
 
