@@ -37,15 +37,18 @@
 
 ## 客户端下载
 
-下载链接：https://dl.nbfast.cc/
+下载网页链接
+https://dl.nbfast.cc/
+telegram下载频道  https://t.me/nimendoushishangdi
 
-- Windows：x64 安装版（推荐）、ARM64 安装版，v1.2.8
-- macOS：Apple Silicon（推荐）、Intel，v1.2.8
-- Android：通用版（推荐）、arm64、32 位 ARM，v1.2.8
-- Android TV：arm64、32 位 ARM，v1.2.8
-- Linux：AppImage、DEB、RPM，独立版本 v4.2.0
+- Windows：x64 安装版（推荐）、ARM64 安装版，
+- macOS：Apple Silicon（推荐）、Intel，
+- Android：通用版（推荐）、arm64、32 位 ARM，
+- Android TV：arm64、32 位 ARM，
+- Linux：AppImage、DEB、RPM，
 - 另有 SHA-256 校验文件
 
 ### iOS 用户
 
-也适合 iOS 用户：使用 Nextin，在弹出的输入框中输入 666b，之后输入账号邮箱和密码，即可获取端内节点使用。
+最推荐使用 Nextin，在弹出的输入框中输入 666b，之后输入账号邮箱和密码，即可获取端内节点使用。
+也可以使用其他客户端
